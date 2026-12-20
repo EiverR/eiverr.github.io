@@ -44,9 +44,10 @@ Submitted. With Jhixon Macías.
 ### Exponential Sums of Long k-Cycles over Finite Fields via Generalized Lucas Sequences 
 Submitted. With Daniel Sierra (Graduate student).
 ## Other Research Contributions
-**OEIS Contributions** (2026) https://oeis.org/search?q=Eiver+Rodr%C3%ADguez&go=Search
+**OEIS Contributions** (2026)
+- https://oeis.org/search?q=Eiver+Rodr%C3%ADguez&go=Search
+  
 ### Current Projects
-
 - The weight and nonlinearity of quartic k-rotation symmetric Boolean functions
 - Recursive exponential sums for k-rotation symmetric Boolean functions
 - A Control Theory for Monomial Dynamical Systems over Finite Fields
